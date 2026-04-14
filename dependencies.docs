@@ -1,0 +1,2 @@
+npm install -D tailwindcss postcss autoprefixer
+npm install typescript @types/react @types/node --save-dev
