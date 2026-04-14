@@ -59,8 +59,9 @@ export function Button({
     .join(" ")
 
   if (asChild && React.isValidElement(children)) {
-    return React.cloneElement(children, {
-      className: [classes, (children.props as { className?: string }).className].filter(Boolean).join(" "),
+    const child = children as React.ReactElement<{ className?: string }>
+    return React.cloneElement(child, {
+      className: [classes, child.props?.className].filter(Boolean).join(" "),
     })
   }
 
